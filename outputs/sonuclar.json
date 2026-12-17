@@ -1,0 +1,86 @@
+{
+  "kategori": [
+    {
+      "kategori": "Bilgisayar",
+      "siparis": 306,
+      "adet": 638,
+      "ciro_tl": 11803000.0
+    },
+    {
+      "kategori": "Monitör",
+      "siparis": 274,
+      "adet": 544,
+      "ciro_tl": 2828800.0
+    },
+    {
+      "kategori": "Yazıcı",
+      "siparis": 272,
+      "adet": 533,
+      "ciro_tl": 1972100.0
+    },
+    {
+      "kategori": "Aksesuar",
+      "siparis": 288,
+      "adet": 558,
+      "ciro_tl": 362700.0
+    }
+  ],
+  "ay": [
+    {
+      "ay": "2026-01",
+      "ciro_tl": 2917650.0,
+      "fark_tl": null
+    },
+    {
+      "ay": "2026-02",
+      "ciro_tl": 3173100.0,
+      "fark_tl": 255450.0
+    },
+    {
+      "ay": "2026-03",
+      "ciro_tl": 3256600.0,
+      "fark_tl": 83500.0
+    },
+    {
+      "ay": "2026-04",
+      "ciro_tl": 2298450.0,
+      "fark_tl": -958150.0
+    },
+    {
+      "ay": "2026-05",
+      "ciro_tl": 2933050.0,
+      "fark_tl": 634600.0
+    },
+    {
+      "ay": "2026-06",
+      "ciro_tl": 2387750.0,
+      "fark_tl": -545300.0
+    }
+  ],
+  "bolge": [
+    {
+      "bolge": "İç Anadolu",
+      "toplam": 310,
+      "iptal": 23,
+      "iptal_yuzdesi": 7.42
+    },
+    {
+      "bolge": "Marmara",
+      "toplam": 323,
+      "iptal": 16,
+      "iptal_yuzdesi": 4.95
+    },
+    {
+      "bolge": "Ege",
+      "toplam": 300,
+      "iptal": 13,
+      "iptal_yuzdesi": 4.33
+    },
+    {
+      "bolge": "Akdeniz",
+      "toplam": 267,
+      "iptal": 8,
+      "iptal_yuzdesi": 3.0
+    }
+  ]
+}

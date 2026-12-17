@@ -1,0 +1,1201 @@
+﻿id,tarih,urun_id,adet,fiyat_kr,bolge,durum
+1,2026-05-18,4,3,370000,Marmara,İptal
+2,2026-04-08,2,2,520000,Marmara,Tamamlandı
+3,2026-01-19,2,1,520000,Marmara,Tamamlandı
+4,2026-05-23,2,2,520000,İç Anadolu,Tamamlandı
+5,2026-06-22,4,2,370000,Akdeniz,Tamamlandı
+6,2026-03-27,1,2,1850000,Ege,Tamamlandı
+7,2026-05-03,1,3,1850000,Marmara,Tamamlandı
+8,2026-03-04,3,3,65000,Akdeniz,Tamamlandı
+9,2026-03-13,1,1,1850000,İç Anadolu,Tamamlandı
+10,2026-02-07,4,1,370000,Akdeniz,Tamamlandı
+11,2026-01-02,2,3,520000,İç Anadolu,Tamamlandı
+12,2026-06-23,1,3,1850000,Akdeniz,Tamamlandı
+13,2026-04-21,3,2,65000,Ege,Tamamlandı
+14,2026-04-15,2,3,520000,Akdeniz,Tamamlandı
+15,2026-03-06,1,1,1850000,Ege,Tamamlandı
+16,2026-05-25,1,3,1850000,Akdeniz,Tamamlandı
+17,2026-05-07,3,2,65000,Marmara,Tamamlandı
+18,2026-03-04,3,1,65000,Marmara,Tamamlandı
+19,2026-01-22,4,3,370000,İç Anadolu,Tamamlandı
+20,2026-02-06,1,3,1850000,Marmara,Tamamlandı
+21,2026-06-03,3,2,65000,Marmara,İptal
+22,2026-04-09,1,1,1850000,Ege,Tamamlandı
+23,2026-03-16,1,2,1850000,Marmara,Tamamlandı
+24,2026-05-26,3,2,65000,Marmara,Tamamlandı
+25,2026-04-10,3,2,65000,İç Anadolu,Tamamlandı
+26,2026-05-15,3,1,65000,Akdeniz,Tamamlandı
+27,2026-02-05,3,3,65000,Ege,Tamamlandı
+28,2026-04-13,1,3,1850000,Akdeniz,Tamamlandı
+29,2026-01-09,4,3,370000,Ege,Tamamlandı
+30,2026-06-18,3,3,65000,Akdeniz,Tamamlandı
+31,2026-01-23,2,1,520000,İç Anadolu,Tamamlandı
+32,2026-05-09,1,2,1850000,Ege,Tamamlandı
+33,2026-03-05,4,1,370000,Akdeniz,Tamamlandı
+34,2026-03-11,1,2,1850000,Ege,Tamamlandı
+35,2026-01-13,1,3,1850000,İç Anadolu,Tamamlandı
+36,2026-05-21,4,3,370000,İç Anadolu,Tamamlandı
+37,2026-02-06,2,3,520000,Ege,Tamamlandı
+38,2026-03-10,1,1,1850000,Ege,Tamamlandı
+39,2026-02-07,2,3,520000,Marmara,Tamamlandı
+40,2026-01-04,1,2,1850000,Marmara,Tamamlandı
+41,2026-04-05,3,2,65000,Ege,İptal
+42,2026-03-18,1,3,1850000,Akdeniz,Tamamlandı
+43,2026-01-02,3,1,65000,Marmara,Tamamlandı
+44,2026-01-06,2,1,520000,Ege,Tamamlandı
+45,2026-02-14,1,3,1850000,Akdeniz,Tamamlandı
+46,2026-03-08,4,3,370000,Akdeniz,Tamamlandı
+47,2026-03-09,2,2,520000,Ege,Tamamlandı
+48,2026-04-06,2,2,520000,İç Anadolu,Tamamlandı
+49,2026-04-10,4,2,370000,İç Anadolu,Tamamlandı
+50,2026-04-16,4,2,370000,Marmara,Tamamlandı
+51,2026-05-07,3,2,65000,Ege,Tamamlandı
+52,2026-06-25,4,1,370000,Akdeniz,Tamamlandı
+53,2026-03-08,1,2,1850000,İç Anadolu,Tamamlandı
+54,2026-01-09,3,3,65000,İç Anadolu,Tamamlandı
+55,2026-01-08,1,3,1850000,Akdeniz,Tamamlandı
+56,2026-02-25,1,3,1850000,Ege,Tamamlandı
+57,2026-06-23,3,3,65000,Akdeniz,Tamamlandı
+58,2026-04-01,4,3,370000,Marmara,Tamamlandı
+59,2026-02-21,3,1,65000,Akdeniz,Tamamlandı
+60,2026-03-06,1,1,1850000,İç Anadolu,Tamamlandı
+61,2026-06-03,1,2,1850000,İç Anadolu,İptal
+62,2026-02-15,1,2,1850000,Marmara,Tamamlandı
+63,2026-05-01,2,2,520000,Marmara,Tamamlandı
+64,2026-01-01,1,3,1850000,Akdeniz,Tamamlandı
+65,2026-01-18,4,2,370000,İç Anadolu,Tamamlandı
+66,2026-06-18,2,2,520000,Marmara,Tamamlandı
+67,2026-01-13,1,1,1850000,Marmara,Tamamlandı
+68,2026-05-25,1,1,1850000,İç Anadolu,Tamamlandı
+69,2026-04-16,1,3,1850000,Ege,Tamamlandı
+70,2026-05-13,1,1,1850000,Ege,Tamamlandı
+71,2026-01-09,2,2,520000,Akdeniz,Tamamlandı
+72,2026-05-11,2,1,520000,İç Anadolu,Tamamlandı
+73,2026-03-07,1,2,1850000,Marmara,Tamamlandı
+74,2026-04-05,4,1,370000,İç Anadolu,Tamamlandı
+75,2026-02-07,2,3,520000,Akdeniz,Tamamlandı
+76,2026-03-14,4,2,370000,Marmara,Tamamlandı
+77,2026-03-15,4,3,370000,Akdeniz,Tamamlandı
+78,2026-02-27,3,1,65000,İç Anadolu,Tamamlandı
+79,2026-06-20,4,3,370000,Marmara,Tamamlandı
+80,2026-03-08,3,3,65000,Akdeniz,Tamamlandı
+81,2026-04-01,2,3,520000,Marmara,İptal
+82,2026-04-10,2,1,520000,Ege,Tamamlandı
+83,2026-02-09,3,1,65000,Marmara,Tamamlandı
+84,2026-04-16,1,3,1850000,Ege,Tamamlandı
+85,2026-06-18,2,1,520000,İç Anadolu,Tamamlandı
+86,2026-05-11,3,1,65000,İç Anadolu,Tamamlandı
+87,2026-06-28,3,3,65000,İç Anadolu,Tamamlandı
+88,2026-05-02,3,2,65000,Akdeniz,Tamamlandı
+89,2026-01-25,1,1,1850000,Akdeniz,Tamamlandı
+90,2026-04-18,1,3,1850000,İç Anadolu,Tamamlandı
+91,2026-06-06,3,1,65000,Ege,Tamamlandı
+92,2026-04-24,3,3,65000,İç Anadolu,Tamamlandı
+93,2026-03-18,1,1,1850000,Marmara,Tamamlandı
+94,2026-04-21,3,3,65000,Akdeniz,Tamamlandı
+95,2026-02-04,1,3,1850000,İç Anadolu,Tamamlandı
+96,2026-02-10,3,1,65000,Marmara,Tamamlandı
+97,2026-03-14,2,2,520000,Akdeniz,Tamamlandı
+98,2026-05-03,4,2,370000,Marmara,Tamamlandı
+99,2026-02-04,4,3,370000,İç Anadolu,Tamamlandı
+100,2026-04-25,4,3,370000,Ege,Tamamlandı
+101,2026-03-23,2,2,520000,İç Anadolu,İptal
+102,2026-02-11,1,3,1850000,İç Anadolu,Tamamlandı
+103,2026-05-13,3,1,65000,Ege,Tamamlandı
+104,2026-03-01,4,3,370000,İç Anadolu,Tamamlandı
+105,2026-03-27,1,1,1850000,İç Anadolu,Tamamlandı
+106,2026-06-10,1,1,1850000,Marmara,Tamamlandı
+107,2026-05-03,2,1,520000,Marmara,Tamamlandı
+108,2026-02-05,1,1,1850000,Akdeniz,Tamamlandı
+109,2026-04-11,1,1,1850000,Ege,Tamamlandı
+110,2026-06-18,1,1,1850000,İç Anadolu,Tamamlandı
+111,2026-01-06,1,1,1850000,İç Anadolu,Tamamlandı
+112,2026-04-27,3,3,65000,Ege,Tamamlandı
+113,2026-03-05,3,3,65000,Marmara,Tamamlandı
+114,2026-01-02,4,2,370000,Ege,Tamamlandı
+115,2026-06-12,3,2,65000,Akdeniz,Tamamlandı
+116,2026-06-27,4,3,370000,Akdeniz,Tamamlandı
+117,2026-04-05,1,2,1850000,Ege,Tamamlandı
+118,2026-02-11,3,2,65000,Marmara,Tamamlandı
+119,2026-01-18,2,3,520000,Marmara,Tamamlandı
+120,2026-03-19,4,2,370000,İç Anadolu,Tamamlandı
+121,2026-04-05,1,3,1850000,Marmara,İptal
+122,2026-06-21,4,1,370000,Marmara,Tamamlandı
+123,2026-06-06,1,1,1850000,Akdeniz,Tamamlandı
+124,2026-05-25,1,3,1850000,Marmara,Tamamlandı
+125,2026-01-21,3,2,65000,Marmara,Tamamlandı
+126,2026-06-09,3,1,65000,Ege,Tamamlandı
+127,2026-03-22,2,2,520000,Marmara,Tamamlandı
+128,2026-01-24,2,3,520000,Akdeniz,Tamamlandı
+129,2026-06-03,3,1,65000,Ege,Tamamlandı
+130,2026-05-27,1,2,1850000,Marmara,Tamamlandı
+131,2026-01-24,4,2,370000,Ege,Tamamlandı
+132,2026-06-23,1,1,1850000,Marmara,Tamamlandı
+133,2026-04-23,3,3,65000,Akdeniz,Tamamlandı
+134,2026-02-25,2,1,520000,Akdeniz,Tamamlandı
+135,2026-06-09,1,3,1850000,Ege,Tamamlandı
+136,2026-02-23,4,2,370000,Marmara,Tamamlandı
+137,2026-02-03,3,1,65000,Marmara,Tamamlandı
+138,2026-03-19,1,2,1850000,Marmara,Tamamlandı
+139,2026-06-14,4,2,370000,İç Anadolu,Tamamlandı
+140,2026-05-20,4,3,370000,İç Anadolu,Tamamlandı
+141,2026-06-19,3,3,65000,İç Anadolu,İptal
+142,2026-04-02,1,2,1850000,İç Anadolu,Tamamlandı
+143,2026-06-26,4,2,370000,İç Anadolu,Tamamlandı
+144,2026-04-08,4,3,370000,İç Anadolu,Tamamlandı
+145,2026-04-04,2,1,520000,Ege,Tamamlandı
+146,2026-02-17,2,3,520000,İç Anadolu,Tamamlandı
+147,2026-04-02,1,3,1850000,Akdeniz,Tamamlandı
+148,2026-04-26,4,1,370000,Akdeniz,Tamamlandı
+149,2026-01-21,2,1,520000,Ege,Tamamlandı
+150,2026-04-06,3,2,65000,Ege,Tamamlandı
+151,2026-03-03,4,1,370000,Marmara,Tamamlandı
+152,2026-06-26,2,2,520000,İç Anadolu,Tamamlandı
+153,2026-06-10,4,1,370000,Ege,Tamamlandı
+154,2026-03-11,1,2,1850000,İç Anadolu,Tamamlandı
+155,2026-01-28,3,2,65000,İç Anadolu,Tamamlandı
+156,2026-04-17,2,1,520000,Ege,Tamamlandı
+157,2026-06-03,3,2,65000,Marmara,Tamamlandı
+158,2026-04-10,2,1,520000,İç Anadolu,Tamamlandı
+159,2026-03-15,2,3,520000,Akdeniz,Tamamlandı
+160,2026-06-07,2,2,520000,Akdeniz,Tamamlandı
+161,2026-06-25,2,1,520000,İç Anadolu,İptal
+162,2026-01-10,4,2,370000,Ege,Tamamlandı
+163,2026-04-18,4,1,370000,Marmara,Tamamlandı
+164,2026-06-25,4,1,370000,Akdeniz,Tamamlandı
+165,2026-06-17,3,3,65000,Marmara,Tamamlandı
+166,2026-02-09,2,1,520000,Ege,Tamamlandı
+167,2026-05-09,1,3,1850000,Ege,Tamamlandı
+168,2026-02-11,4,1,370000,Marmara,Tamamlandı
+169,2026-02-16,1,3,1850000,Ege,Tamamlandı
+170,2026-05-12,4,1,370000,Akdeniz,Tamamlandı
+171,2026-01-21,2,2,520000,Marmara,Tamamlandı
+172,2026-02-24,3,2,65000,Marmara,Tamamlandı
+173,2026-01-04,3,2,65000,Akdeniz,Tamamlandı
+174,2026-05-09,1,1,1850000,İç Anadolu,Tamamlandı
+175,2026-04-16,1,3,1850000,Ege,Tamamlandı
+176,2026-03-07,3,2,65000,Marmara,Tamamlandı
+177,2026-05-10,2,2,520000,İç Anadolu,Tamamlandı
+178,2026-04-13,2,2,520000,Ege,Tamamlandı
+179,2026-03-26,2,1,520000,İç Anadolu,Tamamlandı
+180,2026-04-19,1,2,1850000,Marmara,Tamamlandı
+181,2026-03-23,3,3,65000,Ege,İptal
+182,2026-03-25,4,1,370000,Akdeniz,Tamamlandı
+183,2026-06-04,4,2,370000,Marmara,Tamamlandı
+184,2026-02-23,1,1,1850000,Akdeniz,Tamamlandı
+185,2026-06-19,1,3,1850000,İç Anadolu,Tamamlandı
+186,2026-01-07,2,2,520000,Marmara,Tamamlandı
+187,2026-05-28,1,3,1850000,İç Anadolu,Tamamlandı
+188,2026-06-03,3,1,65000,Ege,Tamamlandı
+189,2026-05-02,3,3,65000,Marmara,Tamamlandı
+190,2026-04-03,2,3,520000,Ege,Tamamlandı
+191,2026-02-06,2,3,520000,Akdeniz,Tamamlandı
+192,2026-06-05,4,3,370000,Akdeniz,Tamamlandı
+193,2026-05-23,4,3,370000,Akdeniz,Tamamlandı
+194,2026-01-20,1,2,1850000,İç Anadolu,Tamamlandı
+195,2026-05-02,3,3,65000,Akdeniz,Tamamlandı
+196,2026-05-09,2,1,520000,Marmara,Tamamlandı
+197,2026-05-19,2,2,520000,İç Anadolu,Tamamlandı
+198,2026-03-04,4,2,370000,Marmara,Tamamlandı
+199,2026-04-24,1,1,1850000,İç Anadolu,Tamamlandı
+200,2026-06-03,1,2,1850000,Ege,Tamamlandı
+201,2026-06-02,3,2,65000,İç Anadolu,İptal
+202,2026-01-09,1,3,1850000,Ege,Tamamlandı
+203,2026-03-02,1,2,1850000,Marmara,Tamamlandı
+204,2026-03-11,3,3,65000,Ege,Tamamlandı
+205,2026-02-22,4,1,370000,Marmara,Tamamlandı
+206,2026-03-16,1,3,1850000,Marmara,Tamamlandı
+207,2026-05-13,3,1,65000,İç Anadolu,Tamamlandı
+208,2026-02-03,4,2,370000,Ege,Tamamlandı
+209,2026-03-26,1,3,1850000,İç Anadolu,Tamamlandı
+210,2026-04-02,3,3,65000,İç Anadolu,Tamamlandı
+211,2026-01-04,1,2,1850000,İç Anadolu,Tamamlandı
+212,2026-03-07,2,1,520000,Ege,Tamamlandı
+213,2026-06-17,3,1,65000,Marmara,Tamamlandı
+214,2026-04-07,4,3,370000,Ege,Tamamlandı
+215,2026-01-28,4,2,370000,Akdeniz,Tamamlandı
+216,2026-01-09,1,3,1850000,Akdeniz,Tamamlandı
+217,2026-01-01,2,3,520000,İç Anadolu,Tamamlandı
+218,2026-03-24,4,2,370000,İç Anadolu,Tamamlandı
+219,2026-03-06,2,3,520000,İç Anadolu,Tamamlandı
+220,2026-01-20,1,1,1850000,Ege,Tamamlandı
+221,2026-02-17,4,3,370000,Ege,İptal
+222,2026-02-16,1,3,1850000,Akdeniz,Tamamlandı
+223,2026-01-10,3,2,65000,Akdeniz,Tamamlandı
+224,2026-01-23,2,3,520000,Akdeniz,Tamamlandı
+225,2026-01-01,1,1,1850000,Marmara,Tamamlandı
+226,2026-02-05,2,1,520000,Ege,Tamamlandı
+227,2026-05-05,4,2,370000,Ege,Tamamlandı
+228,2026-06-10,3,1,65000,Ege,Tamamlandı
+229,2026-06-26,1,1,1850000,İç Anadolu,Tamamlandı
+230,2026-01-11,3,3,65000,Akdeniz,Tamamlandı
+231,2026-05-16,1,1,1850000,Akdeniz,Tamamlandı
+232,2026-03-09,3,3,65000,Ege,Tamamlandı
+233,2026-04-12,2,3,520000,Akdeniz,Tamamlandı
+234,2026-05-11,4,1,370000,İç Anadolu,Tamamlandı
+235,2026-04-11,1,3,1850000,Ege,Tamamlandı
+236,2026-03-23,3,3,65000,İç Anadolu,Tamamlandı
+237,2026-04-17,3,3,65000,Akdeniz,Tamamlandı
+238,2026-02-28,2,1,520000,İç Anadolu,Tamamlandı
+239,2026-06-17,4,1,370000,Ege,Tamamlandı
+240,2026-01-15,2,3,520000,Akdeniz,Tamamlandı
+241,2026-06-28,4,2,370000,Marmara,İptal
+242,2026-05-09,1,1,1850000,Ege,Tamamlandı
+243,2026-03-26,1,2,1850000,İç Anadolu,Tamamlandı
+244,2026-04-28,4,1,370000,Ege,Tamamlandı
+245,2026-05-28,3,2,65000,Akdeniz,Tamamlandı
+246,2026-06-03,2,2,520000,İç Anadolu,Tamamlandı
+247,2026-02-08,4,1,370000,Ege,Tamamlandı
+248,2026-03-20,1,3,1850000,Akdeniz,Tamamlandı
+249,2026-04-19,2,1,520000,Ege,Tamamlandı
+250,2026-03-01,1,1,1850000,Ege,Tamamlandı
+251,2026-03-12,4,2,370000,İç Anadolu,Tamamlandı
+252,2026-03-28,1,2,1850000,Akdeniz,Tamamlandı
+253,2026-02-13,3,1,65000,İç Anadolu,Tamamlandı
+254,2026-01-07,3,2,65000,Akdeniz,Tamamlandı
+255,2026-01-09,1,2,1850000,Akdeniz,Tamamlandı
+256,2026-01-02,2,2,520000,Marmara,Tamamlandı
+257,2026-04-05,3,1,65000,Marmara,Tamamlandı
+258,2026-05-11,3,1,65000,İç Anadolu,Tamamlandı
+259,2026-04-24,3,1,65000,Akdeniz,Tamamlandı
+260,2026-06-16,4,1,370000,Ege,Tamamlandı
+261,2026-04-25,2,1,520000,İç Anadolu,İptal
+262,2026-06-14,2,3,520000,Ege,Tamamlandı
+263,2026-06-09,2,1,520000,İç Anadolu,Tamamlandı
+264,2026-05-11,4,2,370000,Ege,Tamamlandı
+265,2026-03-11,1,3,1850000,İç Anadolu,Tamamlandı
+266,2026-05-11,2,3,520000,Marmara,Tamamlandı
+267,2026-01-06,3,3,65000,Marmara,Tamamlandı
+268,2026-02-17,3,3,65000,Akdeniz,Tamamlandı
+269,2026-05-16,2,2,520000,İç Anadolu,Tamamlandı
+270,2026-01-24,3,1,65000,Ege,Tamamlandı
+271,2026-05-15,1,2,1850000,Akdeniz,Tamamlandı
+272,2026-05-13,3,2,65000,Akdeniz,Tamamlandı
+273,2026-03-26,4,1,370000,Akdeniz,Tamamlandı
+274,2026-03-04,1,2,1850000,Akdeniz,Tamamlandı
+275,2026-05-26,2,3,520000,Marmara,Tamamlandı
+276,2026-06-05,4,2,370000,Marmara,Tamamlandı
+277,2026-05-12,3,1,65000,İç Anadolu,Tamamlandı
+278,2026-04-14,1,2,1850000,Akdeniz,Tamamlandı
+279,2026-01-22,4,3,370000,Ege,Tamamlandı
+280,2026-03-12,3,2,65000,Ege,Tamamlandı
+281,2026-03-19,3,3,65000,Ege,İptal
+282,2026-04-23,1,1,1850000,Ege,Tamamlandı
+283,2026-03-06,3,2,65000,Akdeniz,Tamamlandı
+284,2026-04-25,2,2,520000,Ege,Tamamlandı
+285,2026-02-02,2,2,520000,İç Anadolu,Tamamlandı
+286,2026-06-10,4,2,370000,Marmara,Tamamlandı
+287,2026-05-05,1,1,1850000,Akdeniz,Tamamlandı
+288,2026-06-08,4,1,370000,Ege,Tamamlandı
+289,2026-02-04,1,2,1850000,Akdeniz,Tamamlandı
+290,2026-01-16,2,2,520000,Marmara,Tamamlandı
+291,2026-06-17,3,1,65000,Marmara,Tamamlandı
+292,2026-02-07,1,1,1850000,Ege,Tamamlandı
+293,2026-04-03,3,3,65000,İç Anadolu,Tamamlandı
+294,2026-02-26,4,1,370000,Marmara,Tamamlandı
+295,2026-03-04,4,1,370000,İç Anadolu,Tamamlandı
+296,2026-06-19,4,1,370000,Akdeniz,Tamamlandı
+297,2026-05-01,4,3,370000,İç Anadolu,Tamamlandı
+298,2026-02-23,2,3,520000,İç Anadolu,Tamamlandı
+299,2026-05-10,4,2,370000,Ege,Tamamlandı
+300,2026-05-01,2,3,520000,İç Anadolu,Tamamlandı
+301,2026-02-09,4,3,370000,İç Anadolu,İptal
+302,2026-06-21,3,3,65000,Marmara,Tamamlandı
+303,2026-04-01,3,2,65000,Marmara,Tamamlandı
+304,2026-06-20,2,2,520000,Ege,Tamamlandı
+305,2026-06-25,4,3,370000,Akdeniz,Tamamlandı
+306,2026-01-02,2,2,520000,Akdeniz,Tamamlandı
+307,2026-04-10,4,3,370000,Marmara,Tamamlandı
+308,2026-01-16,1,1,1850000,Marmara,Tamamlandı
+309,2026-05-01,1,2,1850000,Marmara,Tamamlandı
+310,2026-06-26,2,3,520000,Ege,Tamamlandı
+311,2026-02-17,2,1,520000,İç Anadolu,Tamamlandı
+312,2026-06-16,3,3,65000,Marmara,Tamamlandı
+313,2026-03-25,3,3,65000,Akdeniz,Tamamlandı
+314,2026-02-24,3,1,65000,Ege,Tamamlandı
+315,2026-05-04,4,3,370000,İç Anadolu,Tamamlandı
+316,2026-03-02,1,3,1850000,İç Anadolu,Tamamlandı
+317,2026-02-02,2,2,520000,Akdeniz,Tamamlandı
+318,2026-05-15,3,3,65000,Akdeniz,Tamamlandı
+319,2026-01-23,3,3,65000,Marmara,Tamamlandı
+320,2026-06-02,3,1,65000,İç Anadolu,Tamamlandı
+321,2026-01-25,4,2,370000,İç Anadolu,İptal
+322,2026-03-03,4,1,370000,İç Anadolu,Tamamlandı
+323,2026-05-27,1,1,1850000,Ege,Tamamlandı
+324,2026-06-01,4,3,370000,Ege,Tamamlandı
+325,2026-06-10,1,2,1850000,İç Anadolu,Tamamlandı
+326,2026-03-08,1,3,1850000,İç Anadolu,Tamamlandı
+327,2026-04-22,2,2,520000,Ege,Tamamlandı
+328,2026-04-05,3,3,65000,İç Anadolu,Tamamlandı
+329,2026-02-21,2,3,520000,Ege,Tamamlandı
+330,2026-01-20,1,2,1850000,İç Anadolu,Tamamlandı
+331,2026-03-24,1,2,1850000,İç Anadolu,Tamamlandı
+332,2026-01-04,2,2,520000,Ege,Tamamlandı
+333,2026-04-03,1,3,1850000,Akdeniz,Tamamlandı
+334,2026-03-25,1,2,1850000,Ege,Tamamlandı
+335,2026-04-22,3,1,65000,Marmara,Tamamlandı
+336,2026-06-13,4,2,370000,Marmara,Tamamlandı
+337,2026-06-02,2,1,520000,Ege,Tamamlandı
+338,2026-02-27,2,1,520000,Ege,Tamamlandı
+339,2026-02-16,2,1,520000,Akdeniz,Tamamlandı
+340,2026-06-28,4,3,370000,İç Anadolu,Tamamlandı
+341,2026-01-20,1,3,1850000,Marmara,İptal
+342,2026-02-04,2,2,520000,Marmara,Tamamlandı
+343,2026-03-19,2,1,520000,Ege,Tamamlandı
+344,2026-04-09,1,2,1850000,Ege,Tamamlandı
+345,2026-05-15,1,1,1850000,Ege,Tamamlandı
+346,2026-03-22,4,1,370000,Marmara,Tamamlandı
+347,2026-03-13,2,3,520000,Ege,Tamamlandı
+348,2026-02-07,4,1,370000,Marmara,Tamamlandı
+349,2026-05-05,1,2,1850000,Marmara,Tamamlandı
+350,2026-03-16,1,3,1850000,Ege,Tamamlandı
+351,2026-06-17,3,3,65000,İç Anadolu,Tamamlandı
+352,2026-02-09,3,2,65000,Ege,Tamamlandı
+353,2026-06-06,3,1,65000,İç Anadolu,Tamamlandı
+354,2026-02-01,4,1,370000,İç Anadolu,Tamamlandı
+355,2026-01-25,3,2,65000,Ege,Tamamlandı
+356,2026-01-03,2,1,520000,Akdeniz,Tamamlandı
+357,2026-04-23,4,1,370000,Ege,Tamamlandı
+358,2026-02-05,3,3,65000,İç Anadolu,Tamamlandı
+359,2026-04-02,2,1,520000,İç Anadolu,Tamamlandı
+360,2026-03-18,4,3,370000,Akdeniz,Tamamlandı
+361,2026-05-24,2,2,520000,İç Anadolu,İptal
+362,2026-03-16,1,1,1850000,Ege,Tamamlandı
+363,2026-03-19,2,3,520000,İç Anadolu,Tamamlandı
+364,2026-04-22,2,2,520000,Akdeniz,Tamamlandı
+365,2026-01-07,4,1,370000,Ege,Tamamlandı
+366,2026-04-12,2,2,520000,Ege,Tamamlandı
+367,2026-03-07,4,3,370000,Marmara,Tamamlandı
+368,2026-01-08,2,2,520000,Akdeniz,Tamamlandı
+369,2026-03-26,4,2,370000,İç Anadolu,Tamamlandı
+370,2026-06-15,2,3,520000,İç Anadolu,Tamamlandı
+371,2026-03-18,1,2,1850000,Marmara,Tamamlandı
+372,2026-03-17,3,3,65000,Marmara,Tamamlandı
+373,2026-05-20,2,1,520000,Ege,Tamamlandı
+374,2026-03-20,4,2,370000,Marmara,Tamamlandı
+375,2026-03-18,1,3,1850000,Akdeniz,Tamamlandı
+376,2026-01-08,3,2,65000,Akdeniz,Tamamlandı
+377,2026-01-08,2,1,520000,Marmara,Tamamlandı
+378,2026-06-14,3,3,65000,Akdeniz,Tamamlandı
+379,2026-05-14,2,1,520000,Akdeniz,Tamamlandı
+380,2026-05-06,3,1,65000,Ege,Tamamlandı
+381,2026-01-18,3,1,65000,Akdeniz,İptal
+382,2026-02-16,2,3,520000,Akdeniz,Tamamlandı
+383,2026-04-07,2,3,520000,İç Anadolu,Tamamlandı
+384,2026-04-20,3,2,65000,Marmara,Tamamlandı
+385,2026-01-15,1,2,1850000,Marmara,Tamamlandı
+386,2026-06-13,1,3,1850000,Akdeniz,Tamamlandı
+387,2026-02-10,3,2,65000,İç Anadolu,Tamamlandı
+388,2026-01-15,1,3,1850000,İç Anadolu,Tamamlandı
+389,2026-03-09,1,3,1850000,İç Anadolu,Tamamlandı
+390,2026-01-15,4,3,370000,Marmara,Tamamlandı
+391,2026-05-04,2,3,520000,Marmara,Tamamlandı
+392,2026-06-07,1,1,1850000,Ege,Tamamlandı
+393,2026-02-18,3,2,65000,İç Anadolu,Tamamlandı
+394,2026-05-24,1,2,1850000,Marmara,Tamamlandı
+395,2026-01-19,1,3,1850000,Akdeniz,Tamamlandı
+396,2026-05-09,1,3,1850000,İç Anadolu,Tamamlandı
+397,2026-06-10,4,3,370000,İç Anadolu,Tamamlandı
+398,2026-02-21,3,1,65000,Marmara,Tamamlandı
+399,2026-03-09,3,3,65000,İç Anadolu,Tamamlandı
+400,2026-03-05,1,1,1850000,Akdeniz,Tamamlandı
+401,2026-06-03,3,3,65000,Ege,İptal
+402,2026-06-01,3,3,65000,Akdeniz,Tamamlandı
+403,2026-04-11,3,2,65000,Akdeniz,Tamamlandı
+404,2026-01-11,1,1,1850000,İç Anadolu,Tamamlandı
+405,2026-05-24,2,1,520000,Akdeniz,Tamamlandı
+406,2026-03-14,3,3,65000,Marmara,Tamamlandı
+407,2026-01-25,2,2,520000,Marmara,Tamamlandı
+408,2026-01-19,4,1,370000,Ege,Tamamlandı
+409,2026-06-25,3,1,65000,Ege,Tamamlandı
+410,2026-04-15,1,2,1850000,İç Anadolu,Tamamlandı
+411,2026-01-08,4,2,370000,Ege,Tamamlandı
+412,2026-01-09,1,3,1850000,Marmara,Tamamlandı
+413,2026-05-12,2,3,520000,Akdeniz,Tamamlandı
+414,2026-01-11,4,3,370000,Marmara,Tamamlandı
+415,2026-01-16,3,3,65000,İç Anadolu,Tamamlandı
+416,2026-05-23,3,1,65000,Ege,Tamamlandı
+417,2026-03-10,2,1,520000,Akdeniz,Tamamlandı
+418,2026-06-16,3,1,65000,Ege,Tamamlandı
+419,2026-01-16,2,3,520000,Akdeniz,Tamamlandı
+420,2026-01-01,3,1,65000,Marmara,Tamamlandı
+421,2026-02-05,3,3,65000,Ege,İptal
+422,2026-06-07,4,2,370000,İç Anadolu,Tamamlandı
+423,2026-05-02,4,1,370000,Akdeniz,Tamamlandı
+424,2026-04-22,4,2,370000,Marmara,Tamamlandı
+425,2026-01-14,3,2,65000,İç Anadolu,Tamamlandı
+426,2026-04-15,4,3,370000,Ege,Tamamlandı
+427,2026-04-24,4,1,370000,Marmara,Tamamlandı
+428,2026-05-10,1,3,1850000,İç Anadolu,Tamamlandı
+429,2026-03-09,4,3,370000,Akdeniz,Tamamlandı
+430,2026-06-18,3,1,65000,Marmara,Tamamlandı
+431,2026-06-16,3,2,65000,Ege,Tamamlandı
+432,2026-02-09,3,1,65000,İç Anadolu,Tamamlandı
+433,2026-04-18,3,2,65000,İç Anadolu,Tamamlandı
+434,2026-06-02,3,2,65000,Ege,Tamamlandı
+435,2026-06-17,3,2,65000,Akdeniz,Tamamlandı
+436,2026-03-03,4,1,370000,İç Anadolu,Tamamlandı
+437,2026-02-21,3,3,65000,Akdeniz,Tamamlandı
+438,2026-04-03,4,2,370000,İç Anadolu,Tamamlandı
+439,2026-06-07,2,2,520000,Akdeniz,Tamamlandı
+440,2026-03-07,4,1,370000,Marmara,Tamamlandı
+441,2026-01-17,3,3,65000,İç Anadolu,İptal
+442,2026-05-13,3,1,65000,Marmara,Tamamlandı
+443,2026-03-23,3,1,65000,Marmara,Tamamlandı
+444,2026-04-16,2,1,520000,Ege,Tamamlandı
+445,2026-02-24,3,3,65000,İç Anadolu,Tamamlandı
+446,2026-02-14,1,3,1850000,Ege,Tamamlandı
+447,2026-05-26,3,1,65000,Akdeniz,Tamamlandı
+448,2026-04-28,2,1,520000,Marmara,Tamamlandı
+449,2026-01-20,4,2,370000,Ege,Tamamlandı
+450,2026-02-09,4,3,370000,İç Anadolu,Tamamlandı
+451,2026-05-10,1,1,1850000,İç Anadolu,Tamamlandı
+452,2026-05-22,2,1,520000,İç Anadolu,Tamamlandı
+453,2026-06-14,1,3,1850000,Ege,Tamamlandı
+454,2026-04-25,2,2,520000,Ege,Tamamlandı
+455,2026-06-18,2,3,520000,Marmara,Tamamlandı
+456,2026-06-06,2,1,520000,İç Anadolu,Tamamlandı
+457,2026-03-17,3,3,65000,Ege,Tamamlandı
+458,2026-01-17,2,1,520000,Ege,Tamamlandı
+459,2026-05-22,4,2,370000,Ege,Tamamlandı
+460,2026-02-24,1,3,1850000,Marmara,Tamamlandı
+461,2026-04-12,3,3,65000,İç Anadolu,İptal
+462,2026-02-05,3,2,65000,Ege,Tamamlandı
+463,2026-03-05,4,1,370000,Marmara,Tamamlandı
+464,2026-01-18,4,1,370000,Marmara,Tamamlandı
+465,2026-05-08,1,3,1850000,Akdeniz,Tamamlandı
+466,2026-03-01,3,1,65000,İç Anadolu,Tamamlandı
+467,2026-03-02,4,3,370000,Marmara,Tamamlandı
+468,2026-03-04,4,1,370000,Akdeniz,Tamamlandı
+469,2026-02-22,1,1,1850000,İç Anadolu,Tamamlandı
+470,2026-03-06,1,1,1850000,Marmara,Tamamlandı
+471,2026-06-17,2,1,520000,Marmara,Tamamlandı
+472,2026-01-17,4,1,370000,Ege,Tamamlandı
+473,2026-04-15,1,3,1850000,İç Anadolu,Tamamlandı
+474,2026-02-21,3,1,65000,İç Anadolu,Tamamlandı
+475,2026-02-27,1,3,1850000,Marmara,Tamamlandı
+476,2026-01-13,4,1,370000,İç Anadolu,Tamamlandı
+477,2026-05-17,2,3,520000,Akdeniz,Tamamlandı
+478,2026-01-15,4,2,370000,Akdeniz,Tamamlandı
+479,2026-02-20,2,2,520000,Akdeniz,Tamamlandı
+480,2026-01-03,1,2,1850000,Ege,Tamamlandı
+481,2026-05-08,2,1,520000,İç Anadolu,İptal
+482,2026-03-06,4,1,370000,Ege,Tamamlandı
+483,2026-06-21,1,3,1850000,Akdeniz,Tamamlandı
+484,2026-04-04,3,1,65000,Ege,Tamamlandı
+485,2026-01-25,3,2,65000,İç Anadolu,Tamamlandı
+486,2026-05-05,4,3,370000,Ege,Tamamlandı
+487,2026-01-21,3,2,65000,Marmara,Tamamlandı
+488,2026-03-13,4,3,370000,Marmara,Tamamlandı
+489,2026-04-01,3,3,65000,Marmara,Tamamlandı
+490,2026-06-17,4,1,370000,İç Anadolu,Tamamlandı
+491,2026-05-08,2,1,520000,Ege,Tamamlandı
+492,2026-06-06,3,1,65000,Ege,Tamamlandı
+493,2026-06-01,3,3,65000,Marmara,Tamamlandı
+494,2026-02-14,3,1,65000,Ege,Tamamlandı
+495,2026-04-04,4,1,370000,Marmara,Tamamlandı
+496,2026-04-27,3,2,65000,Ege,Tamamlandı
+497,2026-06-03,3,1,65000,Ege,Tamamlandı
+498,2026-01-11,1,2,1850000,Ege,Tamamlandı
+499,2026-05-22,3,1,65000,Marmara,Tamamlandı
+500,2026-02-07,1,2,1850000,Ege,Tamamlandı
+501,2026-06-05,3,1,65000,Marmara,İptal
+502,2026-06-05,1,2,1850000,İç Anadolu,Tamamlandı
+503,2026-06-01,1,3,1850000,Akdeniz,Tamamlandı
+504,2026-04-23,4,3,370000,Marmara,Tamamlandı
+505,2026-03-12,1,2,1850000,İç Anadolu,Tamamlandı
+506,2026-04-05,2,3,520000,Marmara,Tamamlandı
+507,2026-06-03,1,3,1850000,Akdeniz,Tamamlandı
+508,2026-02-13,4,2,370000,Akdeniz,Tamamlandı
+509,2026-06-04,1,1,1850000,Akdeniz,Tamamlandı
+510,2026-01-08,3,1,65000,Akdeniz,Tamamlandı
+511,2026-05-14,4,1,370000,Marmara,Tamamlandı
+512,2026-03-26,3,3,65000,Ege,Tamamlandı
+513,2026-03-01,1,3,1850000,Ege,Tamamlandı
+514,2026-05-13,2,3,520000,Ege,Tamamlandı
+515,2026-01-22,3,2,65000,Ege,Tamamlandı
+516,2026-02-07,4,2,370000,İç Anadolu,Tamamlandı
+517,2026-02-22,2,3,520000,İç Anadolu,Tamamlandı
+518,2026-06-10,4,2,370000,Marmara,Tamamlandı
+519,2026-01-19,4,3,370000,Ege,Tamamlandı
+520,2026-01-02,4,2,370000,İç Anadolu,Tamamlandı
+521,2026-06-06,3,1,65000,Marmara,İptal
+522,2026-06-17,3,3,65000,Marmara,Tamamlandı
+523,2026-03-18,1,3,1850000,Akdeniz,Tamamlandı
+524,2026-05-22,1,2,1850000,İç Anadolu,Tamamlandı
+525,2026-02-06,1,3,1850000,İç Anadolu,Tamamlandı
+526,2026-02-26,2,3,520000,İç Anadolu,Tamamlandı
+527,2026-06-07,1,1,1850000,Ege,Tamamlandı
+528,2026-05-08,2,2,520000,Akdeniz,Tamamlandı
+529,2026-03-06,2,1,520000,Marmara,Tamamlandı
+530,2026-04-09,3,3,65000,İç Anadolu,Tamamlandı
+531,2026-05-26,4,2,370000,Akdeniz,Tamamlandı
+532,2026-02-14,2,3,520000,Ege,Tamamlandı
+533,2026-05-24,4,3,370000,Akdeniz,Tamamlandı
+534,2026-03-17,2,1,520000,Akdeniz,Tamamlandı
+535,2026-04-13,3,3,65000,Marmara,Tamamlandı
+536,2026-01-08,3,3,65000,Akdeniz,Tamamlandı
+537,2026-03-24,4,1,370000,Akdeniz,Tamamlandı
+538,2026-05-23,3,1,65000,İç Anadolu,Tamamlandı
+539,2026-06-07,1,2,1850000,İç Anadolu,Tamamlandı
+540,2026-06-05,4,3,370000,Ege,Tamamlandı
+541,2026-06-02,2,2,520000,Ege,İptal
+542,2026-01-15,1,3,1850000,Akdeniz,Tamamlandı
+543,2026-05-22,2,2,520000,Akdeniz,Tamamlandı
+544,2026-02-09,2,2,520000,Ege,Tamamlandı
+545,2026-06-07,2,1,520000,Ege,Tamamlandı
+546,2026-03-18,3,1,65000,Akdeniz,Tamamlandı
+547,2026-01-04,2,3,520000,Marmara,Tamamlandı
+548,2026-02-26,2,2,520000,Ege,Tamamlandı
+549,2026-02-01,4,1,370000,Marmara,Tamamlandı
+550,2026-03-28,3,1,65000,İç Anadolu,Tamamlandı
+551,2026-04-10,1,1,1850000,İç Anadolu,Tamamlandı
+552,2026-03-13,1,3,1850000,Ege,Tamamlandı
+553,2026-06-28,1,1,1850000,İç Anadolu,Tamamlandı
+554,2026-01-03,2,3,520000,Ege,Tamamlandı
+555,2026-06-23,2,2,520000,Marmara,Tamamlandı
+556,2026-06-01,3,2,65000,Ege,Tamamlandı
+557,2026-06-05,4,2,370000,Akdeniz,Tamamlandı
+558,2026-02-06,4,1,370000,Marmara,Tamamlandı
+559,2026-02-25,4,1,370000,Marmara,Tamamlandı
+560,2026-01-11,2,3,520000,Ege,Tamamlandı
+561,2026-02-27,3,3,65000,Akdeniz,İptal
+562,2026-03-08,2,1,520000,Akdeniz,Tamamlandı
+563,2026-04-15,1,1,1850000,Marmara,Tamamlandı
+564,2026-01-22,1,1,1850000,Ege,Tamamlandı
+565,2026-02-08,1,1,1850000,Marmara,Tamamlandı
+566,2026-03-28,3,2,65000,İç Anadolu,Tamamlandı
+567,2026-02-18,4,1,370000,Marmara,Tamamlandı
+568,2026-06-15,3,2,65000,Ege,Tamamlandı
+569,2026-02-03,3,2,65000,İç Anadolu,Tamamlandı
+570,2026-05-04,2,1,520000,Akdeniz,Tamamlandı
+571,2026-05-04,4,1,370000,Akdeniz,Tamamlandı
+572,2026-06-21,1,2,1850000,Ege,Tamamlandı
+573,2026-06-04,2,1,520000,Marmara,Tamamlandı
+574,2026-03-21,3,1,65000,İç Anadolu,Tamamlandı
+575,2026-05-14,3,1,65000,İç Anadolu,Tamamlandı
+576,2026-01-11,2,3,520000,Akdeniz,Tamamlandı
+577,2026-02-18,1,3,1850000,Akdeniz,Tamamlandı
+578,2026-02-22,2,1,520000,İç Anadolu,Tamamlandı
+579,2026-05-26,4,1,370000,Akdeniz,Tamamlandı
+580,2026-06-01,4,3,370000,Ege,Tamamlandı
+581,2026-03-28,2,3,520000,Akdeniz,İptal
+582,2026-03-23,4,2,370000,Marmara,Tamamlandı
+583,2026-01-17,1,1,1850000,İç Anadolu,Tamamlandı
+584,2026-02-26,4,1,370000,Akdeniz,Tamamlandı
+585,2026-05-11,3,3,65000,İç Anadolu,Tamamlandı
+586,2026-01-01,4,3,370000,Marmara,Tamamlandı
+587,2026-02-11,3,1,65000,Marmara,Tamamlandı
+588,2026-01-18,2,1,520000,Marmara,Tamamlandı
+589,2026-02-02,3,1,65000,Ege,Tamamlandı
+590,2026-04-20,3,3,65000,Akdeniz,Tamamlandı
+591,2026-04-09,1,2,1850000,İç Anadolu,Tamamlandı
+592,2026-05-24,2,2,520000,Ege,Tamamlandı
+593,2026-02-01,4,3,370000,Marmara,Tamamlandı
+594,2026-01-26,2,3,520000,Marmara,Tamamlandı
+595,2026-01-13,2,1,520000,Ege,Tamamlandı
+596,2026-02-03,3,1,65000,Marmara,Tamamlandı
+597,2026-03-17,2,3,520000,Marmara,Tamamlandı
+598,2026-01-20,2,2,520000,Marmara,Tamamlandı
+599,2026-05-05,2,2,520000,Akdeniz,Tamamlandı
+600,2026-05-06,4,1,370000,Ege,Tamamlandı
+601,2026-06-05,3,1,65000,İç Anadolu,İptal
+602,2026-02-12,1,3,1850000,Marmara,Tamamlandı
+603,2026-04-10,3,1,65000,Akdeniz,Tamamlandı
+604,2026-04-02,4,1,370000,Ege,Tamamlandı
+605,2026-05-19,1,1,1850000,Akdeniz,Tamamlandı
+606,2026-06-14,4,1,370000,Marmara,Tamamlandı
+607,2026-01-12,4,3,370000,Akdeniz,Tamamlandı
+608,2026-06-23,3,2,65000,İç Anadolu,Tamamlandı
+609,2026-02-25,4,3,370000,İç Anadolu,Tamamlandı
+610,2026-01-24,2,3,520000,Ege,Tamamlandı
+611,2026-01-13,2,1,520000,Marmara,Tamamlandı
+612,2026-06-01,1,1,1850000,Marmara,Tamamlandı
+613,2026-02-19,1,3,1850000,Akdeniz,Tamamlandı
+614,2026-05-08,3,1,65000,Akdeniz,Tamamlandı
+615,2026-03-19,1,2,1850000,Marmara,Tamamlandı
+616,2026-03-09,1,1,1850000,Marmara,Tamamlandı
+617,2026-05-19,4,3,370000,Ege,Tamamlandı
+618,2026-02-13,2,2,520000,Marmara,Tamamlandı
+619,2026-03-17,4,2,370000,Marmara,Tamamlandı
+620,2026-04-13,3,1,65000,Ege,Tamamlandı
+621,2026-03-20,4,1,370000,İç Anadolu,İptal
+622,2026-03-10,2,1,520000,İç Anadolu,Tamamlandı
+623,2026-02-09,3,3,65000,Akdeniz,Tamamlandı
+624,2026-06-23,3,3,65000,Marmara,Tamamlandı
+625,2026-05-25,3,2,65000,Marmara,Tamamlandı
+626,2026-05-16,4,3,370000,Ege,Tamamlandı
+627,2026-02-04,1,2,1850000,Ege,Tamamlandı
+628,2026-01-25,4,2,370000,Marmara,Tamamlandı
+629,2026-04-13,1,3,1850000,Marmara,Tamamlandı
+630,2026-05-01,1,3,1850000,İç Anadolu,Tamamlandı
+631,2026-01-22,2,2,520000,Marmara,Tamamlandı
+632,2026-05-18,2,1,520000,İç Anadolu,Tamamlandı
+633,2026-01-22,1,3,1850000,Marmara,Tamamlandı
+634,2026-06-07,3,3,65000,Ege,Tamamlandı
+635,2026-06-19,1,1,1850000,Ege,Tamamlandı
+636,2026-01-15,4,1,370000,İç Anadolu,Tamamlandı
+637,2026-06-24,4,1,370000,Marmara,Tamamlandı
+638,2026-01-18,4,1,370000,İç Anadolu,Tamamlandı
+639,2026-03-13,3,3,65000,İç Anadolu,Tamamlandı
+640,2026-01-15,4,1,370000,Ege,Tamamlandı
+641,2026-04-24,2,2,520000,İç Anadolu,İptal
+642,2026-01-10,4,1,370000,Akdeniz,Tamamlandı
+643,2026-06-03,2,2,520000,İç Anadolu,Tamamlandı
+644,2026-02-13,2,2,520000,Ege,Tamamlandı
+645,2026-02-06,1,2,1850000,İç Anadolu,Tamamlandı
+646,2026-03-27,3,2,65000,İç Anadolu,Tamamlandı
+647,2026-02-20,1,3,1850000,Ege,Tamamlandı
+648,2026-02-10,1,3,1850000,Ege,Tamamlandı
+649,2026-01-24,3,1,65000,İç Anadolu,Tamamlandı
+650,2026-03-06,1,3,1850000,Marmara,Tamamlandı
+651,2026-03-18,3,2,65000,İç Anadolu,Tamamlandı
+652,2026-02-11,3,2,65000,Marmara,Tamamlandı
+653,2026-03-07,4,3,370000,İç Anadolu,Tamamlandı
+654,2026-04-28,2,2,520000,İç Anadolu,Tamamlandı
+655,2026-05-25,1,1,1850000,İç Anadolu,Tamamlandı
+656,2026-01-19,2,3,520000,İç Anadolu,Tamamlandı
+657,2026-02-05,1,1,1850000,İç Anadolu,Tamamlandı
+658,2026-05-06,2,1,520000,İç Anadolu,Tamamlandı
+659,2026-01-03,2,2,520000,Marmara,Tamamlandı
+660,2026-02-21,4,3,370000,İç Anadolu,Tamamlandı
+661,2026-04-25,2,3,520000,İç Anadolu,İptal
+662,2026-04-07,3,2,65000,İç Anadolu,Tamamlandı
+663,2026-04-04,2,1,520000,Marmara,Tamamlandı
+664,2026-06-26,2,3,520000,Akdeniz,Tamamlandı
+665,2026-06-27,1,2,1850000,Ege,Tamamlandı
+666,2026-06-25,4,1,370000,Marmara,Tamamlandı
+667,2026-01-11,1,2,1850000,Akdeniz,Tamamlandı
+668,2026-02-27,2,3,520000,Akdeniz,Tamamlandı
+669,2026-04-22,3,3,65000,Marmara,Tamamlandı
+670,2026-03-04,4,3,370000,Marmara,Tamamlandı
+671,2026-02-19,2,1,520000,Marmara,Tamamlandı
+672,2026-03-14,3,1,65000,İç Anadolu,Tamamlandı
+673,2026-02-04,1,2,1850000,Ege,Tamamlandı
+674,2026-06-12,1,3,1850000,Akdeniz,Tamamlandı
+675,2026-01-08,3,2,65000,İç Anadolu,Tamamlandı
+676,2026-03-06,2,1,520000,Marmara,Tamamlandı
+677,2026-04-03,1,3,1850000,Marmara,Tamamlandı
+678,2026-04-07,3,2,65000,İç Anadolu,Tamamlandı
+679,2026-04-08,1,1,1850000,Akdeniz,Tamamlandı
+680,2026-01-22,2,1,520000,Ege,Tamamlandı
+681,2026-06-16,4,1,370000,Marmara,İptal
+682,2026-03-26,3,2,65000,İç Anadolu,Tamamlandı
+683,2026-01-06,1,1,1850000,Marmara,Tamamlandı
+684,2026-01-20,1,3,1850000,Ege,Tamamlandı
+685,2026-01-24,3,2,65000,Ege,Tamamlandı
+686,2026-02-08,3,1,65000,Ege,Tamamlandı
+687,2026-04-20,4,3,370000,İç Anadolu,Tamamlandı
+688,2026-05-09,1,3,1850000,Ege,Tamamlandı
+689,2026-04-14,1,3,1850000,Akdeniz,Tamamlandı
+690,2026-01-06,1,2,1850000,Marmara,Tamamlandı
+691,2026-04-18,4,3,370000,İç Anadolu,Tamamlandı
+692,2026-06-12,1,1,1850000,Akdeniz,Tamamlandı
+693,2026-02-12,4,1,370000,Marmara,Tamamlandı
+694,2026-02-23,4,1,370000,Ege,Tamamlandı
+695,2026-01-23,3,2,65000,Ege,Tamamlandı
+696,2026-03-18,4,3,370000,Akdeniz,Tamamlandı
+697,2026-04-07,3,1,65000,İç Anadolu,Tamamlandı
+698,2026-02-24,3,1,65000,Akdeniz,Tamamlandı
+699,2026-05-21,3,1,65000,Akdeniz,Tamamlandı
+700,2026-04-19,2,1,520000,Akdeniz,Tamamlandı
+701,2026-04-23,2,2,520000,Marmara,İptal
+702,2026-02-12,2,1,520000,Marmara,Tamamlandı
+703,2026-05-15,4,2,370000,Akdeniz,Tamamlandı
+704,2026-05-01,3,2,65000,İç Anadolu,Tamamlandı
+705,2026-02-10,3,1,65000,Ege,Tamamlandı
+706,2026-04-09,1,2,1850000,İç Anadolu,Tamamlandı
+707,2026-02-12,1,1,1850000,Akdeniz,Tamamlandı
+708,2026-03-03,1,2,1850000,İç Anadolu,Tamamlandı
+709,2026-02-27,4,2,370000,İç Anadolu,Tamamlandı
+710,2026-05-08,1,3,1850000,Akdeniz,Tamamlandı
+711,2026-06-03,4,3,370000,Marmara,Tamamlandı
+712,2026-05-01,3,3,65000,İç Anadolu,Tamamlandı
+713,2026-05-28,1,3,1850000,İç Anadolu,Tamamlandı
+714,2026-03-19,1,3,1850000,Ege,Tamamlandı
+715,2026-03-25,1,3,1850000,Marmara,Tamamlandı
+716,2026-02-25,3,2,65000,Ege,Tamamlandı
+717,2026-03-05,4,1,370000,Marmara,Tamamlandı
+718,2026-04-19,3,1,65000,Akdeniz,Tamamlandı
+719,2026-03-01,1,2,1850000,Marmara,Tamamlandı
+720,2026-01-23,3,3,65000,Akdeniz,Tamamlandı
+721,2026-01-01,2,3,520000,Ege,İptal
+722,2026-04-14,1,1,1850000,Akdeniz,Tamamlandı
+723,2026-03-09,1,1,1850000,Marmara,Tamamlandı
+724,2026-01-17,4,1,370000,Marmara,Tamamlandı
+725,2026-02-02,3,1,65000,Marmara,Tamamlandı
+726,2026-05-03,1,3,1850000,Marmara,Tamamlandı
+727,2026-02-20,3,1,65000,İç Anadolu,Tamamlandı
+728,2026-04-19,3,1,65000,İç Anadolu,Tamamlandı
+729,2026-06-28,1,3,1850000,Marmara,Tamamlandı
+730,2026-04-10,2,2,520000,Akdeniz,Tamamlandı
+731,2026-01-14,4,2,370000,Akdeniz,Tamamlandı
+732,2026-02-21,2,3,520000,Marmara,Tamamlandı
+733,2026-02-27,1,3,1850000,Marmara,Tamamlandı
+734,2026-03-08,3,1,65000,Marmara,Tamamlandı
+735,2026-04-04,4,1,370000,Akdeniz,Tamamlandı
+736,2026-05-02,1,1,1850000,Akdeniz,Tamamlandı
+737,2026-02-02,3,1,65000,Akdeniz,Tamamlandı
+738,2026-05-06,1,3,1850000,Marmara,Tamamlandı
+739,2026-06-22,2,3,520000,Marmara,Tamamlandı
+740,2026-01-12,2,2,520000,Akdeniz,Tamamlandı
+741,2026-03-07,1,2,1850000,Akdeniz,İptal
+742,2026-02-27,1,3,1850000,İç Anadolu,Tamamlandı
+743,2026-02-19,3,2,65000,İç Anadolu,Tamamlandı
+744,2026-02-08,4,2,370000,Ege,Tamamlandı
+745,2026-01-08,2,3,520000,İç Anadolu,Tamamlandı
+746,2026-01-04,1,1,1850000,İç Anadolu,Tamamlandı
+747,2026-03-20,1,1,1850000,Marmara,Tamamlandı
+748,2026-05-20,4,1,370000,İç Anadolu,Tamamlandı
+749,2026-06-20,4,3,370000,Ege,Tamamlandı
+750,2026-01-14,2,2,520000,Akdeniz,Tamamlandı
+751,2026-03-20,1,2,1850000,Akdeniz,Tamamlandı
+752,2026-03-05,3,1,65000,Marmara,Tamamlandı
+753,2026-01-07,3,1,65000,Ege,Tamamlandı
+754,2026-05-15,1,3,1850000,Ege,Tamamlandı
+755,2026-03-03,4,1,370000,Marmara,Tamamlandı
+756,2026-01-14,4,3,370000,Akdeniz,Tamamlandı
+757,2026-01-23,3,2,65000,İç Anadolu,Tamamlandı
+758,2026-02-03,1,2,1850000,Marmara,Tamamlandı
+759,2026-03-07,4,2,370000,Ege,Tamamlandı
+760,2026-01-12,2,3,520000,Marmara,Tamamlandı
+761,2026-04-24,4,2,370000,İç Anadolu,İptal
+762,2026-05-07,4,3,370000,Akdeniz,Tamamlandı
+763,2026-03-15,1,1,1850000,Ege,Tamamlandı
+764,2026-01-09,4,1,370000,İç Anadolu,Tamamlandı
+765,2026-04-15,1,1,1850000,Akdeniz,Tamamlandı
+766,2026-04-21,4,1,370000,Ege,Tamamlandı
+767,2026-02-06,2,1,520000,Marmara,Tamamlandı
+768,2026-03-13,3,3,65000,İç Anadolu,Tamamlandı
+769,2026-03-13,3,1,65000,İç Anadolu,Tamamlandı
+770,2026-04-25,4,2,370000,İç Anadolu,Tamamlandı
+771,2026-02-28,1,1,1850000,İç Anadolu,Tamamlandı
+772,2026-04-06,4,3,370000,Marmara,Tamamlandı
+773,2026-05-17,1,2,1850000,Marmara,Tamamlandı
+774,2026-06-11,3,1,65000,Ege,Tamamlandı
+775,2026-01-18,2,1,520000,Ege,Tamamlandı
+776,2026-04-01,3,1,65000,Marmara,Tamamlandı
+777,2026-06-16,4,3,370000,Marmara,Tamamlandı
+778,2026-03-11,2,1,520000,İç Anadolu,Tamamlandı
+779,2026-04-28,4,1,370000,Marmara,Tamamlandı
+780,2026-06-19,2,3,520000,Akdeniz,Tamamlandı
+781,2026-04-16,4,1,370000,Marmara,İptal
+782,2026-01-03,2,1,520000,Akdeniz,Tamamlandı
+783,2026-03-13,1,3,1850000,Ege,Tamamlandı
+784,2026-06-22,2,3,520000,Marmara,Tamamlandı
+785,2026-03-21,1,2,1850000,Akdeniz,Tamamlandı
+786,2026-02-19,4,2,370000,İç Anadolu,Tamamlandı
+787,2026-05-06,1,3,1850000,Akdeniz,Tamamlandı
+788,2026-03-08,1,3,1850000,Akdeniz,Tamamlandı
+789,2026-05-21,2,3,520000,Akdeniz,Tamamlandı
+790,2026-04-15,3,2,65000,İç Anadolu,Tamamlandı
+791,2026-02-28,1,3,1850000,Akdeniz,Tamamlandı
+792,2026-04-07,1,3,1850000,Ege,Tamamlandı
+793,2026-06-17,3,3,65000,Ege,Tamamlandı
+794,2026-03-10,4,2,370000,Akdeniz,Tamamlandı
+795,2026-06-22,3,1,65000,Akdeniz,Tamamlandı
+796,2026-01-02,1,1,1850000,Ege,Tamamlandı
+797,2026-06-11,2,2,520000,İç Anadolu,Tamamlandı
+798,2026-03-23,4,1,370000,Ege,Tamamlandı
+799,2026-05-04,3,3,65000,İç Anadolu,Tamamlandı
+800,2026-06-06,3,2,65000,İç Anadolu,Tamamlandı
+801,2026-04-27,4,3,370000,Ege,İptal
+802,2026-02-20,4,3,370000,Ege,Tamamlandı
+803,2026-03-21,1,3,1850000,Akdeniz,Tamamlandı
+804,2026-02-19,4,3,370000,Ege,Tamamlandı
+805,2026-02-28,1,3,1850000,İç Anadolu,Tamamlandı
+806,2026-06-14,2,1,520000,Ege,Tamamlandı
+807,2026-04-25,4,2,370000,Ege,Tamamlandı
+808,2026-03-15,1,2,1850000,Ege,Tamamlandı
+809,2026-03-21,4,2,370000,İç Anadolu,Tamamlandı
+810,2026-03-12,1,1,1850000,Marmara,Tamamlandı
+811,2026-06-01,2,1,520000,Akdeniz,Tamamlandı
+812,2026-06-16,2,2,520000,Marmara,Tamamlandı
+813,2026-01-23,1,2,1850000,Ege,Tamamlandı
+814,2026-05-04,2,3,520000,Ege,Tamamlandı
+815,2026-06-24,4,2,370000,Ege,Tamamlandı
+816,2026-02-12,4,1,370000,İç Anadolu,Tamamlandı
+817,2026-01-28,3,2,65000,Ege,Tamamlandı
+818,2026-04-07,1,3,1850000,Ege,Tamamlandı
+819,2026-03-21,3,3,65000,İç Anadolu,Tamamlandı
+820,2026-03-04,1,2,1850000,Akdeniz,Tamamlandı
+821,2026-06-01,2,1,520000,Marmara,İptal
+822,2026-03-01,3,3,65000,Marmara,Tamamlandı
+823,2026-02-17,1,3,1850000,Akdeniz,Tamamlandı
+824,2026-02-03,2,2,520000,Marmara,Tamamlandı
+825,2026-05-27,4,2,370000,İç Anadolu,Tamamlandı
+826,2026-01-20,1,1,1850000,Ege,Tamamlandı
+827,2026-05-25,1,2,1850000,Marmara,Tamamlandı
+828,2026-04-14,3,2,65000,Marmara,Tamamlandı
+829,2026-02-22,1,1,1850000,İç Anadolu,Tamamlandı
+830,2026-01-19,3,1,65000,Ege,Tamamlandı
+831,2026-03-25,1,2,1850000,Akdeniz,Tamamlandı
+832,2026-03-19,4,2,370000,Akdeniz,Tamamlandı
+833,2026-02-24,4,3,370000,Akdeniz,Tamamlandı
+834,2026-03-06,2,1,520000,Marmara,Tamamlandı
+835,2026-03-19,4,3,370000,Marmara,Tamamlandı
+836,2026-01-08,2,3,520000,İç Anadolu,Tamamlandı
+837,2026-02-12,3,3,65000,Marmara,Tamamlandı
+838,2026-04-07,1,2,1850000,Akdeniz,Tamamlandı
+839,2026-05-22,2,3,520000,Marmara,Tamamlandı
+840,2026-05-09,3,2,65000,Ege,Tamamlandı
+841,2026-03-12,2,1,520000,Akdeniz,İptal
+842,2026-04-05,1,1,1850000,Akdeniz,Tamamlandı
+843,2026-01-04,4,2,370000,Akdeniz,Tamamlandı
+844,2026-03-26,3,1,65000,Marmara,Tamamlandı
+845,2026-01-19,4,3,370000,Marmara,Tamamlandı
+846,2026-03-25,1,2,1850000,Marmara,Tamamlandı
+847,2026-06-22,1,3,1850000,İç Anadolu,Tamamlandı
+848,2026-03-23,2,1,520000,İç Anadolu,Tamamlandı
+849,2026-02-03,1,2,1850000,Ege,Tamamlandı
+850,2026-02-17,1,3,1850000,Marmara,Tamamlandı
+851,2026-05-19,2,1,520000,Marmara,Tamamlandı
+852,2026-02-23,4,2,370000,İç Anadolu,Tamamlandı
+853,2026-05-20,2,1,520000,Akdeniz,Tamamlandı
+854,2026-04-06,3,2,65000,Marmara,Tamamlandı
+855,2026-06-06,3,1,65000,Ege,Tamamlandı
+856,2026-05-11,4,3,370000,Marmara,Tamamlandı
+857,2026-01-25,3,2,65000,Ege,Tamamlandı
+858,2026-05-09,2,2,520000,Akdeniz,Tamamlandı
+859,2026-05-26,3,1,65000,İç Anadolu,Tamamlandı
+860,2026-05-25,2,1,520000,İç Anadolu,Tamamlandı
+861,2026-04-17,1,3,1850000,Marmara,İptal
+862,2026-03-04,3,3,65000,İç Anadolu,Tamamlandı
+863,2026-05-23,2,1,520000,Marmara,Tamamlandı
+864,2026-06-05,1,2,1850000,Ege,Tamamlandı
+865,2026-02-10,3,1,65000,Marmara,Tamamlandı
+866,2026-02-06,3,3,65000,Marmara,Tamamlandı
+867,2026-01-02,1,3,1850000,Akdeniz,Tamamlandı
+868,2026-02-20,2,3,520000,Ege,Tamamlandı
+869,2026-05-25,1,3,1850000,İç Anadolu,Tamamlandı
+870,2026-04-20,2,1,520000,İç Anadolu,Tamamlandı
+871,2026-01-10,3,2,65000,Marmara,Tamamlandı
+872,2026-02-18,2,2,520000,İç Anadolu,Tamamlandı
+873,2026-06-26,1,3,1850000,Marmara,Tamamlandı
+874,2026-03-22,3,1,65000,İç Anadolu,Tamamlandı
+875,2026-04-11,2,3,520000,Marmara,Tamamlandı
+876,2026-05-26,3,3,65000,İç Anadolu,Tamamlandı
+877,2026-03-10,2,1,520000,Marmara,Tamamlandı
+878,2026-02-10,2,3,520000,Ege,Tamamlandı
+879,2026-01-03,1,1,1850000,Marmara,Tamamlandı
+880,2026-03-21,2,2,520000,Ege,Tamamlandı
+881,2026-03-19,3,1,65000,Ege,İptal
+882,2026-05-20,2,3,520000,İç Anadolu,Tamamlandı
+883,2026-05-22,2,1,520000,Marmara,Tamamlandı
+884,2026-02-21,4,1,370000,Akdeniz,Tamamlandı
+885,2026-04-18,4,2,370000,Akdeniz,Tamamlandı
+886,2026-06-13,1,2,1850000,İç Anadolu,Tamamlandı
+887,2026-02-22,1,3,1850000,Akdeniz,Tamamlandı
+888,2026-02-05,3,2,65000,Marmara,Tamamlandı
+889,2026-06-05,2,3,520000,Ege,Tamamlandı
+890,2026-06-07,3,1,65000,İç Anadolu,Tamamlandı
+891,2026-01-18,3,2,65000,Ege,Tamamlandı
+892,2026-05-03,4,3,370000,Akdeniz,Tamamlandı
+893,2026-02-19,1,2,1850000,Marmara,Tamamlandı
+894,2026-02-26,1,1,1850000,Akdeniz,Tamamlandı
+895,2026-05-21,3,2,65000,Marmara,Tamamlandı
+896,2026-01-22,2,1,520000,Ege,Tamamlandı
+897,2026-04-25,3,2,65000,İç Anadolu,Tamamlandı
+898,2026-02-20,4,1,370000,İç Anadolu,Tamamlandı
+899,2026-01-25,1,2,1850000,İç Anadolu,Tamamlandı
+900,2026-02-20,4,3,370000,Ege,Tamamlandı
+901,2026-04-26,1,3,1850000,Ege,İptal
+902,2026-05-03,4,2,370000,Marmara,Tamamlandı
+903,2026-05-23,3,3,65000,İç Anadolu,Tamamlandı
+904,2026-04-06,1,3,1850000,Akdeniz,Tamamlandı
+905,2026-04-12,3,1,65000,Ege,Tamamlandı
+906,2026-02-03,1,2,1850000,Ege,Tamamlandı
+907,2026-06-19,4,3,370000,Akdeniz,Tamamlandı
+908,2026-02-14,1,3,1850000,İç Anadolu,Tamamlandı
+909,2026-05-04,4,2,370000,Akdeniz,Tamamlandı
+910,2026-02-21,4,2,370000,Marmara,Tamamlandı
+911,2026-05-01,1,3,1850000,Ege,Tamamlandı
+912,2026-02-02,3,3,65000,Akdeniz,Tamamlandı
+913,2026-04-16,1,2,1850000,Akdeniz,Tamamlandı
+914,2026-06-18,3,2,65000,Ege,Tamamlandı
+915,2026-05-20,4,3,370000,İç Anadolu,Tamamlandı
+916,2026-04-14,4,1,370000,Marmara,Tamamlandı
+917,2026-02-12,1,1,1850000,Ege,Tamamlandı
+918,2026-02-14,2,2,520000,Marmara,Tamamlandı
+919,2026-02-15,1,1,1850000,Akdeniz,Tamamlandı
+920,2026-03-23,4,2,370000,İç Anadolu,Tamamlandı
+921,2026-02-20,2,1,520000,Akdeniz,İptal
+922,2026-06-09,4,1,370000,Marmara,Tamamlandı
+923,2026-01-16,1,2,1850000,Marmara,Tamamlandı
+924,2026-05-06,2,3,520000,Marmara,Tamamlandı
+925,2026-02-04,4,1,370000,Marmara,Tamamlandı
+926,2026-03-18,4,2,370000,Akdeniz,Tamamlandı
+927,2026-03-09,2,1,520000,Marmara,Tamamlandı
+928,2026-04-24,2,2,520000,İç Anadolu,Tamamlandı
+929,2026-05-08,3,3,65000,Marmara,Tamamlandı
+930,2026-06-01,3,1,65000,Ege,Tamamlandı
+931,2026-05-23,1,2,1850000,Ege,Tamamlandı
+932,2026-01-28,3,3,65000,Ege,Tamamlandı
+933,2026-02-03,4,1,370000,Akdeniz,Tamamlandı
+934,2026-05-12,1,3,1850000,Akdeniz,Tamamlandı
+935,2026-02-06,3,1,65000,Marmara,Tamamlandı
+936,2026-06-23,4,1,370000,Akdeniz,Tamamlandı
+937,2026-05-07,4,3,370000,Marmara,Tamamlandı
+938,2026-04-09,4,1,370000,Akdeniz,Tamamlandı
+939,2026-03-08,3,1,65000,Ege,Tamamlandı
+940,2026-05-14,3,3,65000,Marmara,Tamamlandı
+941,2026-02-24,4,1,370000,İç Anadolu,İptal
+942,2026-01-26,1,3,1850000,Marmara,Tamamlandı
+943,2026-01-01,3,3,65000,İç Anadolu,Tamamlandı
+944,2026-05-20,2,1,520000,Akdeniz,Tamamlandı
+945,2026-05-20,1,3,1850000,Ege,Tamamlandı
+946,2026-05-10,4,1,370000,Ege,Tamamlandı
+947,2026-04-26,1,1,1850000,Ege,Tamamlandı
+948,2026-05-26,3,3,65000,Ege,Tamamlandı
+949,2026-05-28,1,3,1850000,Marmara,Tamamlandı
+950,2026-02-11,2,1,520000,İç Anadolu,Tamamlandı
+951,2026-05-09,2,1,520000,Marmara,Tamamlandı
+952,2026-05-24,2,3,520000,Akdeniz,Tamamlandı
+953,2026-02-14,3,1,65000,Marmara,Tamamlandı
+954,2026-04-24,3,1,65000,Ege,Tamamlandı
+955,2026-01-21,4,3,370000,Marmara,Tamamlandı
+956,2026-06-01,3,1,65000,İç Anadolu,Tamamlandı
+957,2026-04-26,1,2,1850000,Ege,Tamamlandı
+958,2026-01-25,2,2,520000,Ege,Tamamlandı
+959,2026-01-18,4,2,370000,Akdeniz,Tamamlandı
+960,2026-03-28,4,2,370000,İç Anadolu,Tamamlandı
+961,2026-06-02,1,2,1850000,Marmara,İptal
+962,2026-06-13,3,3,65000,Akdeniz,Tamamlandı
+963,2026-05-19,4,2,370000,Akdeniz,Tamamlandı
+964,2026-02-12,3,1,65000,Marmara,Tamamlandı
+965,2026-04-22,2,3,520000,Marmara,Tamamlandı
+966,2026-05-15,2,3,520000,İç Anadolu,Tamamlandı
+967,2026-01-24,2,1,520000,Akdeniz,Tamamlandı
+968,2026-01-24,2,3,520000,Ege,Tamamlandı
+969,2026-06-13,1,3,1850000,Marmara,Tamamlandı
+970,2026-02-18,1,2,1850000,Marmara,Tamamlandı
+971,2026-06-02,2,1,520000,Ege,Tamamlandı
+972,2026-04-06,4,1,370000,Marmara,Tamamlandı
+973,2026-02-03,2,3,520000,Marmara,Tamamlandı
+974,2026-06-20,3,2,65000,Marmara,Tamamlandı
+975,2026-05-17,3,3,65000,Ege,Tamamlandı
+976,2026-05-11,4,2,370000,Ege,Tamamlandı
+977,2026-05-27,4,2,370000,Akdeniz,Tamamlandı
+978,2026-06-24,2,1,520000,Marmara,Tamamlandı
+979,2026-01-04,3,3,65000,Akdeniz,Tamamlandı
+980,2026-01-21,1,3,1850000,İç Anadolu,Tamamlandı
+981,2026-03-07,3,3,65000,İç Anadolu,İptal
+982,2026-01-01,2,2,520000,Akdeniz,Tamamlandı
+983,2026-06-13,4,1,370000,Ege,Tamamlandı
+984,2026-05-17,3,1,65000,Ege,Tamamlandı
+985,2026-03-08,2,3,520000,Akdeniz,Tamamlandı
+986,2026-05-15,2,1,520000,Marmara,Tamamlandı
+987,2026-02-13,1,2,1850000,İç Anadolu,Tamamlandı
+988,2026-02-25,3,3,65000,Marmara,Tamamlandı
+989,2026-01-28,2,1,520000,Marmara,Tamamlandı
+990,2026-04-12,2,1,520000,Akdeniz,Tamamlandı
+991,2026-03-17,2,1,520000,Ege,Tamamlandı
+992,2026-01-06,1,3,1850000,İç Anadolu,Tamamlandı
+993,2026-01-11,3,3,65000,Ege,Tamamlandı
+994,2026-01-06,4,2,370000,Akdeniz,Tamamlandı
+995,2026-03-28,4,3,370000,İç Anadolu,Tamamlandı
+996,2026-01-28,1,3,1850000,İç Anadolu,Tamamlandı
+997,2026-01-23,3,1,65000,Ege,Tamamlandı
+998,2026-02-27,2,2,520000,Marmara,Tamamlandı
+999,2026-04-07,2,3,520000,İç Anadolu,Tamamlandı
+1000,2026-03-24,3,3,65000,Akdeniz,Tamamlandı
+1001,2026-01-20,4,3,370000,İç Anadolu,İptal
+1002,2026-01-02,2,3,520000,Marmara,Tamamlandı
+1003,2026-05-16,2,3,520000,Ege,Tamamlandı
+1004,2026-02-22,4,1,370000,Akdeniz,Tamamlandı
+1005,2026-01-26,2,2,520000,Ege,Tamamlandı
+1006,2026-02-07,3,3,65000,Ege,Tamamlandı
+1007,2026-01-15,3,3,65000,Ege,Tamamlandı
+1008,2026-06-11,1,2,1850000,İç Anadolu,Tamamlandı
+1009,2026-05-07,1,1,1850000,Marmara,Tamamlandı
+1010,2026-01-10,4,2,370000,Akdeniz,Tamamlandı
+1011,2026-01-08,4,3,370000,İç Anadolu,Tamamlandı
+1012,2026-05-02,4,2,370000,İç Anadolu,Tamamlandı
+1013,2026-06-24,2,2,520000,İç Anadolu,Tamamlandı
+1014,2026-01-22,2,2,520000,Marmara,Tamamlandı
+1015,2026-04-05,1,1,1850000,Ege,Tamamlandı
+1016,2026-06-01,1,1,1850000,Marmara,Tamamlandı
+1017,2026-03-09,1,3,1850000,Marmara,Tamamlandı
+1018,2026-05-14,3,1,65000,Marmara,Tamamlandı
+1019,2026-01-09,2,1,520000,İç Anadolu,Tamamlandı
+1020,2026-04-18,2,2,520000,Ege,Tamamlandı
+1021,2026-02-25,1,2,1850000,Akdeniz,İptal
+1022,2026-04-25,2,2,520000,Akdeniz,Tamamlandı
+1023,2026-02-06,3,3,65000,Akdeniz,Tamamlandı
+1024,2026-06-19,1,3,1850000,Marmara,Tamamlandı
+1025,2026-01-13,2,3,520000,İç Anadolu,Tamamlandı
+1026,2026-06-28,2,2,520000,Marmara,Tamamlandı
+1027,2026-04-11,3,2,65000,Marmara,Tamamlandı
+1028,2026-03-04,2,2,520000,Akdeniz,Tamamlandı
+1029,2026-05-14,4,2,370000,İç Anadolu,Tamamlandı
+1030,2026-02-03,4,1,370000,İç Anadolu,Tamamlandı
+1031,2026-01-11,3,2,65000,Ege,Tamamlandı
+1032,2026-06-09,2,3,520000,Marmara,Tamamlandı
+1033,2026-06-25,1,2,1850000,Marmara,Tamamlandı
+1034,2026-03-23,1,2,1850000,İç Anadolu,Tamamlandı
+1035,2026-01-03,2,2,520000,Akdeniz,Tamamlandı
+1036,2026-06-06,3,2,65000,İç Anadolu,Tamamlandı
+1037,2026-05-20,1,2,1850000,İç Anadolu,Tamamlandı
+1038,2026-02-16,1,3,1850000,Ege,Tamamlandı
+1039,2026-03-05,1,2,1850000,Marmara,Tamamlandı
+1040,2026-03-05,3,2,65000,Ege,Tamamlandı
+1041,2026-05-03,4,3,370000,Marmara,İptal
+1042,2026-04-17,2,3,520000,Ege,Tamamlandı
+1043,2026-06-16,3,2,65000,Ege,Tamamlandı
+1044,2026-04-23,1,3,1850000,Akdeniz,Tamamlandı
+1045,2026-01-15,3,1,65000,Ege,Tamamlandı
+1046,2026-02-28,4,2,370000,Akdeniz,Tamamlandı
+1047,2026-06-02,3,2,65000,Akdeniz,Tamamlandı
+1048,2026-03-02,4,1,370000,Marmara,Tamamlandı
+1049,2026-05-15,3,1,65000,Marmara,Tamamlandı
+1050,2026-01-21,4,3,370000,Ege,Tamamlandı
+1051,2026-06-12,3,3,65000,Marmara,Tamamlandı
+1052,2026-04-13,1,1,1850000,İç Anadolu,Tamamlandı
+1053,2026-02-09,2,3,520000,Akdeniz,Tamamlandı
+1054,2026-06-09,4,1,370000,İç Anadolu,Tamamlandı
+1055,2026-05-10,4,1,370000,Marmara,Tamamlandı
+1056,2026-06-10,1,1,1850000,Ege,Tamamlandı
+1057,2026-01-13,1,3,1850000,Akdeniz,Tamamlandı
+1058,2026-02-26,4,1,370000,Marmara,Tamamlandı
+1059,2026-03-16,4,2,370000,Akdeniz,Tamamlandı
+1060,2026-04-03,2,1,520000,Marmara,Tamamlandı
+1061,2026-04-08,1,1,1850000,Ege,İptal
+1062,2026-04-19,2,2,520000,Marmara,Tamamlandı
+1063,2026-03-10,4,2,370000,Ege,Tamamlandı
+1064,2026-05-09,3,3,65000,Ege,Tamamlandı
+1065,2026-06-06,3,3,65000,İç Anadolu,Tamamlandı
+1066,2026-03-07,4,3,370000,İç Anadolu,Tamamlandı
+1067,2026-05-27,1,2,1850000,Ege,Tamamlandı
+1068,2026-03-11,4,2,370000,İç Anadolu,Tamamlandı
+1069,2026-01-14,2,2,520000,Ege,Tamamlandı
+1070,2026-04-18,4,2,370000,Marmara,Tamamlandı
+1071,2026-02-16,1,1,1850000,Akdeniz,Tamamlandı
+1072,2026-06-20,3,3,65000,Marmara,Tamamlandı
+1073,2026-06-17,1,1,1850000,Ege,Tamamlandı
+1074,2026-02-10,4,3,370000,Marmara,Tamamlandı
+1075,2026-05-17,4,3,370000,Ege,Tamamlandı
+1076,2026-02-12,3,2,65000,Ege,Tamamlandı
+1077,2026-04-16,4,1,370000,Ege,Tamamlandı
+1078,2026-05-04,3,3,65000,Akdeniz,Tamamlandı
+1079,2026-02-14,2,1,520000,İç Anadolu,Tamamlandı
+1080,2026-06-21,4,3,370000,Akdeniz,Tamamlandı
+1081,2026-05-25,1,1,1850000,İç Anadolu,İptal
+1082,2026-03-23,2,1,520000,İç Anadolu,Tamamlandı
+1083,2026-03-09,1,3,1850000,Akdeniz,Tamamlandı
+1084,2026-01-08,3,3,65000,Marmara,Tamamlandı
+1085,2026-06-03,1,1,1850000,Ege,Tamamlandı
+1086,2026-04-13,1,1,1850000,Akdeniz,Tamamlandı
+1087,2026-02-05,1,2,1850000,Marmara,Tamamlandı
+1088,2026-01-16,2,3,520000,Ege,Tamamlandı
+1089,2026-04-20,4,3,370000,Marmara,Tamamlandı
+1090,2026-06-27,3,1,65000,Ege,Tamamlandı
+1091,2026-05-23,2,2,520000,Akdeniz,Tamamlandı
+1092,2026-05-17,2,3,520000,Ege,Tamamlandı
+1093,2026-06-13,3,3,65000,İç Anadolu,Tamamlandı
+1094,2026-06-25,1,1,1850000,Ege,Tamamlandı
+1095,2026-02-01,2,1,520000,Akdeniz,Tamamlandı
+1096,2026-06-18,2,3,520000,İç Anadolu,Tamamlandı
+1097,2026-02-18,2,3,520000,İç Anadolu,Tamamlandı
+1098,2026-01-03,1,2,1850000,Marmara,Tamamlandı
+1099,2026-05-23,2,2,520000,Akdeniz,Tamamlandı
+1100,2026-03-17,4,3,370000,Akdeniz,Tamamlandı
+1101,2026-06-10,4,3,370000,Akdeniz,İptal
+1102,2026-01-27,2,3,520000,İç Anadolu,Tamamlandı
+1103,2026-01-14,1,3,1850000,Akdeniz,Tamamlandı
+1104,2026-02-10,2,3,520000,Ege,Tamamlandı
+1105,2026-04-05,2,1,520000,Ege,Tamamlandı
+1106,2026-05-19,2,3,520000,İç Anadolu,Tamamlandı
+1107,2026-05-06,4,1,370000,Akdeniz,Tamamlandı
+1108,2026-06-23,1,1,1850000,Akdeniz,Tamamlandı
+1109,2026-06-01,4,3,370000,Ege,Tamamlandı
+1110,2026-06-11,1,3,1850000,Akdeniz,Tamamlandı
+1111,2026-04-26,3,2,65000,Akdeniz,Tamamlandı
+1112,2026-05-14,1,1,1850000,İç Anadolu,Tamamlandı
+1113,2026-04-06,4,1,370000,Marmara,Tamamlandı
+1114,2026-03-15,1,1,1850000,Ege,Tamamlandı
+1115,2026-05-07,2,3,520000,İç Anadolu,Tamamlandı
+1116,2026-01-14,4,3,370000,Marmara,Tamamlandı
+1117,2026-06-02,2,2,520000,Akdeniz,Tamamlandı
+1118,2026-01-17,3,1,65000,İç Anadolu,Tamamlandı
+1119,2026-02-14,4,1,370000,Marmara,Tamamlandı
+1120,2026-03-03,4,2,370000,Akdeniz,Tamamlandı
+1121,2026-06-03,3,1,65000,Ege,İptal
+1122,2026-02-24,1,1,1850000,İç Anadolu,Tamamlandı
+1123,2026-06-05,2,1,520000,İç Anadolu,Tamamlandı
+1124,2026-04-13,2,2,520000,Ege,Tamamlandı
+1125,2026-02-25,4,3,370000,Marmara,Tamamlandı
+1126,2026-05-01,2,1,520000,Marmara,Tamamlandı
+1127,2026-02-12,2,3,520000,İç Anadolu,Tamamlandı
+1128,2026-01-27,3,1,65000,Ege,Tamamlandı
+1129,2026-01-10,2,3,520000,İç Anadolu,Tamamlandı
+1130,2026-03-13,2,3,520000,İç Anadolu,Tamamlandı
+1131,2026-03-15,1,2,1850000,Ege,Tamamlandı
+1132,2026-02-10,3,1,65000,Ege,Tamamlandı
+1133,2026-03-08,2,3,520000,Ege,Tamamlandı
+1134,2026-01-02,1,2,1850000,Akdeniz,Tamamlandı
+1135,2026-05-03,3,1,65000,Akdeniz,Tamamlandı
+1136,2026-05-03,4,3,370000,Marmara,Tamamlandı
+1137,2026-04-02,3,2,65000,Akdeniz,Tamamlandı
+1138,2026-03-20,4,3,370000,Ege,Tamamlandı
+1139,2026-02-08,3,3,65000,İç Anadolu,Tamamlandı
+1140,2026-04-26,4,3,370000,İç Anadolu,Tamamlandı
+1141,2026-01-12,1,3,1850000,İç Anadolu,İptal
+1142,2026-01-04,3,2,65000,İç Anadolu,Tamamlandı
+1143,2026-03-18,3,3,65000,Marmara,Tamamlandı
+1144,2026-04-26,3,1,65000,Marmara,Tamamlandı
+1145,2026-05-15,3,1,65000,Marmara,Tamamlandı
+1146,2026-01-12,3,1,65000,Marmara,Tamamlandı
+1147,2026-05-03,1,3,1850000,İç Anadolu,Tamamlandı
+1148,2026-06-24,4,2,370000,İç Anadolu,Tamamlandı
+1149,2026-03-21,2,3,520000,Ege,Tamamlandı
+1150,2026-03-02,4,3,370000,Ege,Tamamlandı
+1151,2026-05-05,2,1,520000,Akdeniz,Tamamlandı
+1152,2026-03-08,2,1,520000,İç Anadolu,Tamamlandı
+1153,2026-03-12,3,1,65000,Akdeniz,Tamamlandı
+1154,2026-02-18,1,1,1850000,Marmara,Tamamlandı
+1155,2026-05-04,4,2,370000,Marmara,Tamamlandı
+1156,2026-04-17,4,2,370000,İç Anadolu,Tamamlandı
+1157,2026-02-09,4,3,370000,Marmara,Tamamlandı
+1158,2026-03-09,4,2,370000,Akdeniz,Tamamlandı
+1159,2026-05-24,1,1,1850000,İç Anadolu,Tamamlandı
+1160,2026-02-26,2,2,520000,Ege,Tamamlandı
+1161,2026-01-25,1,3,1850000,Marmara,İptal
+1162,2026-02-07,4,1,370000,Marmara,Tamamlandı
+1163,2026-01-03,1,1,1850000,Marmara,Tamamlandı
+1164,2026-02-26,2,2,520000,Ege,Tamamlandı
+1165,2026-04-04,4,3,370000,Akdeniz,Tamamlandı
+1166,2026-02-28,3,1,65000,Ege,Tamamlandı
+1167,2026-03-22,3,1,65000,İç Anadolu,Tamamlandı
+1168,2026-04-20,3,3,65000,İç Anadolu,Tamamlandı
+1169,2026-01-28,3,2,65000,Marmara,Tamamlandı
+1170,2026-02-26,2,3,520000,Marmara,Tamamlandı
+1171,2026-05-16,1,1,1850000,Ege,Tamamlandı
+1172,2026-01-20,3,1,65000,Ege,Tamamlandı
+1173,2026-04-18,4,2,370000,İç Anadolu,Tamamlandı
+1174,2026-03-03,4,1,370000,Ege,Tamamlandı
+1175,2026-01-01,4,1,370000,Marmara,Tamamlandı
+1176,2026-02-21,1,3,1850000,Marmara,Tamamlandı
+1177,2026-06-26,1,2,1850000,İç Anadolu,Tamamlandı
+1178,2026-03-14,2,2,520000,Akdeniz,Tamamlandı
+1179,2026-02-03,2,3,520000,İç Anadolu,Tamamlandı
+1180,2026-01-19,2,2,520000,Marmara,Tamamlandı
+1181,2026-04-27,3,1,65000,İç Anadolu,İptal
+1182,2026-01-17,2,2,520000,Ege,Tamamlandı
+1183,2026-04-21,4,1,370000,Ege,Tamamlandı
+1184,2026-01-06,3,1,65000,Ege,Tamamlandı
+1185,2026-06-06,1,3,1850000,Marmara,Tamamlandı
+1186,2026-02-20,3,1,65000,Ege,Tamamlandı
+1187,2026-04-07,2,3,520000,Ege,Tamamlandı
+1188,2026-06-11,2,1,520000,Akdeniz,Tamamlandı
+1189,2026-04-01,3,2,65000,İç Anadolu,Tamamlandı
+1190,2026-01-15,1,1,1850000,Marmara,Tamamlandı
+1191,2026-04-10,2,2,520000,Akdeniz,Tamamlandı
+1192,2026-06-13,3,3,65000,Marmara,Tamamlandı
+1193,2026-01-07,2,2,520000,İç Anadolu,Tamamlandı
+1194,2026-05-08,4,3,370000,Ege,Tamamlandı
+1195,2026-03-21,1,2,1850000,İç Anadolu,Tamamlandı
+1196,2026-02-13,1,3,1850000,Marmara,Tamamlandı
+1197,2026-05-14,1,3,1850000,İç Anadolu,Tamamlandı
+1198,2026-01-03,4,2,370000,Akdeniz,Tamamlandı
+1199,2026-04-02,4,1,370000,Marmara,Tamamlandı
+1200,2026-04-10,2,1,520000,Ege,Tamamlandı
